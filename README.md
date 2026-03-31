@@ -1,0 +1,2 @@
+# runmetest
+w
